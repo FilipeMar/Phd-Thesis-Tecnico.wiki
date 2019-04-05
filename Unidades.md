@@ -1,4 +1,4 @@
-O ficheiro [`00.Definitions/packages.tex`](https://github.com/FilipeMar/ThesisIST/blob/master/00.Definitions/packages.tex) contém uma secção para a declaração de unidades novas no final do ficheiro.
+O ficheiro [`00.Definitions/packages.tex`](https://github.com/FilipeMar/Phd-Thesis-Tecnico/blob/master/00.Definitions/packages.tex) contém uma secção para a declaração de unidades novas no final do ficheiro.
 *Exemplos:*
 * `\DeclareSIUnit\Mtoe{\mega \tonne oe}`, uso no texto: `\SI{100}{\Mtoe}`
 

@@ -9,7 +9,7 @@ Detailed information can be found in the [glossaries documentation](https://www.
 
 ## Acronyms
 
-The acronyms are declared in the [acronyms list](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/7.Acronyms-List.tex).
+The acronyms are declared in the [acronyms list](https://github.com/FilipeMar/Phd-Thesis-Tecnico/blob/master/00.Definitions/Acronyms-List.tex).
 
 *Example:*
 
@@ -28,42 +28,37 @@ In the text, you use `\gls{cophp}`.
 
 ## Notation
 
-The notation is declared in the [list of notation symbols](https://github.com/FilipeMar/ThesisIST/blob/master/0.Inicio/8.Notation-List.tex).
+The notation is declared in the [list of notation symbols](https://github.com/FilipeMar/Phd-Thesis-Tecnico/blob/master/00.Definitions/Notation-List.tex).
 
-The notation list allows 3 sections: latin letters, greek letters, subscripts, Rates, Ratios:
+The notation has 4 section per default: latinletters, greekletters, subscripts, Rates and Ratios.
+Each section has its own glossary, declared at the beggining of the file as f.ex. :
 ```LaTeX
-\newglossaryentry{latinletters}{name={Latin Letters},description={},sort=a} 
-\newglossaryentry{greekletters}{name={Greek Letters},description={},sort=b} 
-\newglossaryentry{subscripts}{name={Subscripts},description={},sort=c} 
-\newglossaryentry{rates}{name={Rates},description={},sort=d} 
-\newglossaryentry{ratios}{name={Ratios},description={},sort=e}
+\newglossary*{latinletters}{Latin Letters}
 ```
-
-The section title is altered in the option `name=title`.
-New sections can be added according to the code line bellow, by attributing a new letter to `sort`, in this case it would be f.ex. `sort=f`:
+The addition of new glossaries can be done by declaring it in the respective section in the file [Notation-List.tex](https://github.com/FilipeMar/Phd-Thesis-Tecnico/blob/master/00.Definitions/Notation-List.tex) with:
 ```LaTeX
-\newglossaryentry{reftitle}{name={title},description={},sort=<section's refletter for ordering>}
+\newglossary*{referência}{título}
 ```
-
+Note that when you comment an unnecessary glossary, you need to comment all respective entries. Alternatively, you can just comment the `printglossary` statement.
 
 The notation entries are declared as
 ```LaTeX
-\newglossaryentry{refname}{
-sort=<section's refletter><ordering letter, ex: 1st letter of the word>, 
-name={symbol or \ensuremath{symbol in the math environment}}, 
-description={description}, 
-parent=section's reftitle}
+\newglossaryentry{referência}{ 
+name={<símbolo ou letra a aparecer>}, 
+description={Descrição [Unidades]}, 
+type=<nome do glossário>}
 ```
-
 *Example:*
 You declare
 ```LaTeX
-\newglossaryentry{A}{sort=aA, 
+\newglossaryentry{A}{ 
 name={\ensuremath{A}}, 
 description={Cross-sectional area [\si{\meter\squared}]}, 
-parent=latinletters}
+type=latinletters}
 ```
-In the text, you use `\gls{A}`.
+In the text, you use  `\gls{A}`.
+
+The file has a number of entries that can be used as example.
 
 ## Building glossaries
 

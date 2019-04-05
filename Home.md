@@ -42,3 +42,5 @@ Podes editá-lo para acrescentar os teus comandos personalizados.
 #### [Glossários / Acrónimos / Notação](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Glossário---Acrónimos---Notação)
 
 #### [Unidades](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Unidades)
+
+#### [Comandos](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Comandos-Especiais)

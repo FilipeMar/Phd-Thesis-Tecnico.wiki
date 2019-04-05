@@ -1,17 +1,17 @@
 # Português
 
-[Página Inicial](https://github.com/FilipeMar/ThesisIST/wiki)
+[Página Inicial](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki)
 
-[Glossários / Acrónimos / Notação](https://github.com/FilipeMar/ThesisIST/wiki/Glossário---Acrónimos---Notação)
+[Glossários / Acrónimos / Notação](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Glossário---Acrónimos---Notação)
 
-[Unidades](https://github.com/FilipeMar/ThesisIST/wiki/Unidades)
+[Unidades](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Unidades)
 
-[Comandos LaTeX definidos neste template](https://github.com/FilipeMar/Doctoral-Thesis-IST/wiki/Comandos-Especiais)
+[Comandos LaTeX definidos neste template](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Comandos-Especiais)
 
 # English
 
-[Home](https://github.com/FilipeMar/ThesisIST/wiki/Home-(english-version))
+[Home](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Home-(english-version))
 
-[Glossaries / Acronyms / Notations](https://github.com/FilipeMar/ThesisIST/wiki/Glossaries---Acronyms---Notation)
+[Glossaries / Acronyms / Notations](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Glossaries---Acronyms---Notation)
 
-[Units](https://github.com/FilipeMar/ThesisIST/wiki/Units)
+[Units](https://github.com/FilipeMar/Phd-Thesis-Tecnico/wiki/Units)

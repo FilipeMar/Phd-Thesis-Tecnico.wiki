@@ -1,4 +1,4 @@
-The file [`00.Definitions/packages.tex`](https://github.com/FilipeMar/ThesisIST/blob/master/00.Definitions/packages.tex) contains at its bottom, a section with the declaration of new units.
+The file [`00.Definitions/packages.tex`](https://github.com/FilipeMar/Phd-Thesis-Tecnico/blob/master/00.Definitions/packages.tex) contains at its bottom, a section with the declaration of new units.
 *Examples:*
 * `\DeclareSIUnit\Mtoe{\mega \tonne oe}`, use in text: `\SI{100}{\Mtoe}`
 
